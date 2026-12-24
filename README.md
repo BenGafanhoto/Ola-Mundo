@@ -20,9 +20,12 @@ _itálico_
 # Titulo 1
 ## Titulo 2
 ### Titulo 3
+
 teste
--
+
 Linha
+---
+
 Lista numerada:
 1. um
 2. dois
@@ -42,3 +45,24 @@ Lista de Tarefas:
 - [x] Fazer o programa principal
 - [x] Testar o código
 - [ ] Fazer a reunião com o cliente
+
+---
+
+Tabela
+
+Num | Nome | Nota
+---|---|---
+1 | Guanabara | 10,0
+2 | Benjamin | 9,5
+
+Acabou a tabela
+
+Código: `document.getElementById()`
+
+Programa: 
+```
+nome = 'Benjamin'
+print(f'O nome é {nome}')
+```
+
+👌😎
